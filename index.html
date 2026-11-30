@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kktcemlakilan.com — Çok yakında</title>
+<meta name="description" content="Kuzey Kıbrıs'ın emlak ilanları, yayından önce kontrol edilmiş ve tek yerde. kktcemlakilan.com çok yakında açılıyor.">
+<meta property="og:title" content="kktcemlakilan.com — Çok yakında">
+<meta property="og:description" content="Kuzey Kıbrıs'ın emlak ilanları, yayından önce kontrol edilmiş ve tek yerde.">
+<meta property="og:image" content="https://kktcemlakilan.com/img/paylasim.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="/img/favicon.png">
+<!-- Açılış öncesi sayfa: form, çerez, izleme kodu yok (KVK onayı öncesi kişisel veri toplanmaz). -->
+<style>
+  @font-face { font-family: 'Onest'; font-weight: 100 900; font-display: swap; src: url('/fonts/onest-latin-wght-normal.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+  @font-face { font-family: 'Onest'; font-weight: 100 900; font-display: swap; src: url('/fonts/onest-latin-ext-wght-normal.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0; }
+  @font-face { font-family: 'Onest'; font-weight: 100 900; font-display: swap; src: url('/fonts/onest-cyrillic-wght-normal.woff2') format('woff2');
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: 'Vazirmatn'; font-weight: 100 900; font-display: swap; src: url('/fonts/vazirmatn-arabic-wght-normal.woff2') format('woff2');
+    unicode-range: U+0600-06FF, U+0750-077F, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC; }
+  :root { --mavi: #396f86; --koyu: #0e2633; --turuncu: #ed871c; --acik: #f5f9ff; --kum: #d7c099; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body { font-family: 'Onest', 'Vazirmatn', system-ui, sans-serif; color: #fff; background: var(--koyu);
+         -webkit-font-smoothing: antialiased; }
+  .sahne { position: relative; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column;
+           background: linear-gradient(180deg, rgba(14,38,51,.55) 0%, rgba(14,38,51,.35) 38%, rgba(14,38,51,.92) 100%),
+                       url('/img/kapak.webp') center 40% / cover no-repeat; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px clamp(20px, 5vw, 64px); }
+  .logo { background: #fff; border-radius: 14px; padding: 8px 14px; display: inline-flex; }
+  .logo img { height: 44px; width: auto; display: block; }
+  nav.diller { display: flex; flex-wrap: wrap; gap: 4px; max-width: 100%; background: rgba(14,38,51,.55); border-radius: 999px; padding: 4px; }
+  nav.diller button { font: inherit; font-size: 14px; color: #fff; background: none; border: 0; border-radius: 999px;
+                      padding: 6px 12px; cursor: pointer; }
+  nav.diller button[aria-pressed="true"] { background: #fff; color: var(--koyu); font-weight: 600; }
+  nav.diller button:focus-visible, a:focus-visible { outline: 2px solid var(--turuncu); outline-offset: 2px; }
+  main { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; padding: 0 clamp(20px, 5vw, 64px) clamp(32px, 7vh, 72px); }
+  .rozet { align-self: flex-start; background: var(--turuncu); color: #fff; font-weight: 700; font-size: 14px;
+           padding: 6px 14px; border-radius: 999px; margin-bottom: 18px; }
+  h1 { font-size: clamp(34px, 6vw, 68px); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 18px; max-width: 15ch; font-weight: 800; }
+  .alt { font-size: clamp(17px, 2vw, 21px); line-height: 1.5; max-width: 52ch; margin: 0 0 28px; color: #e8f0f4; }
+  ul.noktalar { list-style: none; padding: 0; margin: 0 0 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+                gap: 12px; max-width: 900px; }
+  ul.noktalar li { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); border-radius: 14px;
+                   padding: 14px 16px; font-size: 15px; line-height: 1.4; backdrop-filter: blur(6px); }
+  ul.noktalar strong { display: block; font-size: 16px; margin-bottom: 2px; }
+  .ofis { font-size: 16px; line-height: 1.5; color: #e8f0f4; margin: 0; }
+  .ofis a { color: #fff; font-weight: 700; text-decoration-color: var(--turuncu); text-underline-offset: 3px; }
+  footer { padding: 14px clamp(20px, 5vw, 64px) 20px; font-size: 12px; color: #a9b8c3; display: flex; flex-wrap: wrap;
+           justify-content: space-between; gap: 8px; background: var(--koyu); }
+  footer a { color: inherit; }
+  html[dir="rtl"] body { font-family: 'Vazirmatn', 'Onest', system-ui, sans-serif; }
+  html[dir="rtl"] h1 { letter-spacing: 0; line-height: 1.3; }
+  @media (max-width: 640px) {
+    header { flex-direction: column; align-items: flex-start; }
+    .logo img { height: 38px; }
+    nav.diller button { padding: 6px 9px; font-size: 13px; }
+  }
+  html, body { overflow-x: hidden; }
+</style>
+</head>
+<body>
+<div class="sahne">
+  <header>
+    <a class="logo" href="/" aria-label="kktcemlakilan.com"><img src="/img/logo.png" alt="kktcemlakilan.com" width="93" height="44"></a>
+    <nav class="diller" aria-label="Dil">
+      <button type="button" data-dil="tr" lang="tr">Türkçe</button>
+      <button type="button" data-dil="en" lang="en">English</button>
+      <button type="button" data-dil="ru" lang="ru">Русский</button>
+      <button type="button" data-dil="de" lang="de">Deutsch</button>
+      <button type="button" data-dil="fa" lang="fa">فارسی</button>
+    </nav>
+  </header>
+  <main>
+    <span class="rozet" data-m="rozet">Çok yakında</span>
+    <h1 data-m="baslik">Kuzey Kıbrıs'ın emlak ilanları, tek yerde.</h1>
+    <p class="alt" data-m="alt">Satılık, kiralık ve günlük kiralık evler, arsalar ve yeni projeler. Her ilan yayından önce kontrol ediliyor. Açılışa az kaldı.</p>
+    <ul class="noktalar">
+      <li><strong data-m="n1b">Kontrol edilmiş ilanlar</strong><span data-m="n1">Her ilan yayına çıkmadan önce ekibimizce incelenir.</span></li>
+      <li><strong data-m="n2b">Beş dilde</strong><span data-m="n2">Türkçe, English, Русский, Deutsch ve فارسی.</span></li>
+      <li><strong data-m="n3b">Doğrudan iletişim</strong><span data-m="n3">İlan sahibine ya da emlak ofisine telefonla, WhatsApp'tan ulaşın.</span></li>
+    </ul>
+    <p class="ofis"><span data-m="ofis">Emlak ofisi misiniz? Açılıştan önce tanışalım:</span> <a href="mailto:info@kktcemlakilan.com">info@kktcemlakilan.com</a></p>
+  </main>
+</div>
+<footer>
+  <span>© 2026 Poyraz Özer Trading Ltd. · kktcemlakilan.com</span>
+  <span data-m="foto">Fotoğraf: Girne limanı, A.Savin, Wikimedia Commons (Free Art License 1.3)</span>
+</footer>
+<script>
+(function () {
+  var M = {
+    tr: { title: "kktcemlakilan.com — Çok yakında", rozet: "Çok yakında", baslik: "Kuzey Kıbrıs'ın emlak ilanları, tek yerde.",
+          alt: "Satılık, kiralık ve günlük kiralık evler, arsalar ve yeni projeler. Her ilan yayından önce kontrol ediliyor. Açılışa az kaldı.",
+          n1b: "Kontrol edilmiş ilanlar", n1: "Her ilan yayına çıkmadan önce ekibimizce incelenir.",
+          n2b: "Beş dilde", n2: "Türkçe, English, Русский, Deutsch ve فارسی.",
+          n3b: "Doğrudan iletişim", n3: "İlan sahibine ya da emlak ofisine telefonla, WhatsApp'tan ulaşın.",
+          ofis: "Emlak ofisi misiniz? Açılıştan önce tanışalım:", nav: "Dil",
+          foto: "Fotoğraf: Girne limanı, A.Savin, Wikimedia Commons (Free Art License 1.3)" },
+    en: { title: "kktcemlakilan.com — Coming soon", rozet: "Coming soon", baslik: "North Cyprus property listings, in one place.",
+          alt: "Homes for sale, long-term and holiday rentals, land and new developments. Every listing is checked before it goes live. We open soon.",
+          n1b: "Checked listings", n1: "Our team reviews every listing before it is published.",
+          n2b: "In five languages", n2: "Türkçe, English, Русский, Deutsch and فارسی.",
+          n3b: "Direct contact", n3: "Call or WhatsApp the owner or the agency directly.",
+          ofis: "Are you an estate agency? Let's talk before we launch:", nav: "Language",
+          foto: "Photo: Kyrenia harbour, A.Savin, Wikimedia Commons (Free Art License 1.3)" },
+    ru: { title: "kktcemlakilan.com — Скоро открытие", rozet: "Скоро открытие", baslik: "Недвижимость Северного Кипра в одном месте.",
+          alt: "Продажа, долгосрочная и посуточная аренда, земля и новостройки. Каждое объявление проверяется перед публикацией. Открываемся совсем скоро.",
+          n1b: "Проверенные объявления", n1: "Наша команда проверяет каждое объявление до публикации.",
+          n2b: "На пяти языках", n2: "Türkçe, English, Русский, Deutsch и فارسی.",
+          n3b: "Прямой контакт", n3: "Звоните или пишите в WhatsApp владельцу или агентству напрямую.",
+          ofis: "Вы агентство недвижимости? Давайте познакомимся до открытия:", nav: "Язык",
+          foto: "Фото: гавань Кирении, A.Savin, Wikimedia Commons (Free Art License 1.3)" },
+    de: { title: "kktcemlakilan.com — Bald verfügbar", rozet: "Bald verfügbar", baslik: "Immobilien in Nordzypern, an einem Ort.",
+          alt: "Kaufen, Mieten und Ferienmiete, Grundstücke und Neubauprojekte. Jede Anzeige wird vor der Veröffentlichung geprüft. Wir starten in Kürze.",
+          n1b: "Geprüfte Anzeigen", n1: "Unser Team prüft jede Anzeige, bevor sie online geht.",
+          n2b: "In fünf Sprachen", n2: "Türkçe, English, Русский, Deutsch und فارسی.",
+          n3b: "Direkter Kontakt", n3: "Rufen Sie den Eigentümer oder das Maklerbüro direkt an oder schreiben Sie per WhatsApp.",
+          ofis: "Sie sind ein Immobilienbüro? Lernen wir uns vor dem Start kennen:", nav: "Sprache",
+          foto: "Foto: Hafen von Kyrenia, A.Savin, Wikimedia Commons (Free Art License 1.3)" },
+    fa: { title: "kktcemlakilan.com — به‌زودی", rozet: "به‌زودی", baslik: "آگهی‌های املاک قبرس شمالی، در یک جا.",
+          alt: "خرید، اجاره بلندمدت و روزانه، زمین و پروژه‌های جدید. هر آگهی پیش از انتشار بررسی می‌شود. به‌زودی افتتاح می‌کنیم.",
+          n1b: "آگهی‌های بررسی‌شده", n1: "تیم ما هر آگهی را پیش از انتشار بررسی می‌کند.",
+          n2b: "به پنج زبان", n2: "Türkçe، English، Русский، Deutsch و فارسی.",
+          n3b: "تماس مستقیم", n3: "مستقیماً با مالک یا آژانس تماس بگیرید یا در واتس‌اپ پیام دهید.",
+          ofis: "آژانس املاک هستید؟ پیش از افتتاح با هم آشنا شویم:", nav: "زبان",
+          foto: "عکس: بندر گیرنه، A.Savin، ویکی‌مدیا کامانز (Free Art License 1.3)" }
+  };
+  function uygula(dil) {
+    var m = M[dil] || M.tr;
+    document.documentElement.lang = dil;
+    document.documentElement.dir = dil === 'fa' ? 'rtl' : 'ltr';
+    document.title = m.title;
+    document.querySelectorAll('[data-m]').forEach(function (el) { el.textContent = m[el.getAttribute('data-m')]; });
+    document.querySelector('nav.diller').setAttribute('aria-label', m.nav);
+    document.querySelectorAll('nav.diller button').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-dil') === dil ? 'true' : 'false');
+    });
+  }
+  function secilen() {
+    var h = (location.hash || '').replace('#', '');
+    if (M[h]) return h;
+    var tarayici = (navigator.languages || [navigator.language || 'tr']);
+    for (var i = 0; i < tarayici.length; i++) {
+      var k = String(tarayici[i]).slice(0, 2).toLowerCase();
+      if (M[k]) return k;
+    }
+    return 'tr';
+  }
+  document.querySelectorAll('nav.diller button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var dil = b.getAttribute('data-dil');
+      history.replaceState(null, '', '#' + dil);
+      uygula(dil);
+    });
+  });
+  window.addEventListener('hashchange', function () { uygula(secilen()); });
+  uygula(secilen());
+})();
+</script>
+</body>
+</html>
