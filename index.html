@@ -3,13 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>kktcemlakilan.com — Çok yakında</title>
+<title>KKTC Emlak İlan · kktcemlakilan.com — Çok yakında</title>
 <meta name="description" content="Kuzey Kıbrıs'ın emlak ilanları, yayından önce kontrol edilmiş ve tek yerde. kktcemlakilan.com çok yakında açılıyor.">
-<meta property="og:title" content="kktcemlakilan.com — Çok yakında">
+<meta property="og:title" content="KKTC Emlak İlan · kktcemlakilan.com — Çok yakında">
+<meta property="og:site_name" content="KKTC Emlak İlan">
 <meta property="og:description" content="Kuzey Kıbrıs'ın emlak ilanları, yayından önce kontrol edilmiş ve tek yerde.">
 <meta property="og:image" content="https://kktcemlakilan.com/img/paylasim.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="/img/favicon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"KKTC Emlak İlan","url":"https://kktcemlakilan.com","logo":"https://kktcemlakilan.com/img/logo.png","email":"info@kktcemlakilan.com","telephone":"+90 539 118 95 00","parentOrganization":{"@type":"Organization","name":"Poyraz Özer Trading Ltd."}}</script>
 <!-- Açılış öncesi sayfa: form, çerez, izleme kodu yok (KVK onayı öncesi kişisel veri toplanmaz). -->
 <style>
   @font-face { font-family: 'Onest'; font-weight: 100 900; font-display: swap; src: url('/fonts/onest-latin-wght-normal.woff2') format('woff2');
@@ -31,6 +33,11 @@
   header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px clamp(20px, 5vw, 64px); }
   .logo { background: #fff; border-radius: 14px; padding: 8px 14px; display: inline-flex; }
   .logo img { height: 44px; width: auto; display: block; }
+  .kimlik { display: flex; align-items: center; gap: 14px; }
+  .marka { font-weight: 800; font-size: 20px; letter-spacing: -0.01em; text-shadow: 0 1px 10px rgba(14,38,51,.6); }
+  .iletisim { font-size: 16px; line-height: 1.5; color: #e8f0f4; margin: 10px 0 0; }
+  .iletisim a { color: #fff; font-weight: 700; text-decoration-color: var(--turuncu); text-underline-offset: 3px; }
+  .iletisim bdi { unicode-bidi: isolate; }
   nav.diller { display: flex; flex-wrap: wrap; gap: 4px; max-width: 100%; background: rgba(14,38,51,.55); border-radius: 999px; padding: 4px; }
   nav.diller button { font: inherit; font-size: 14px; color: #fff; background: none; border: 0; border-radius: 999px;
                       padding: 6px 12px; cursor: pointer; }
@@ -57,6 +64,7 @@
   @media (max-width: 640px) {
     header { flex-direction: column; align-items: flex-start; }
     .logo img { height: 38px; }
+    .marka { font-size: 18px; }
     nav.diller button { padding: 6px 9px; font-size: 13px; }
   }
   html, body { overflow-x: hidden; }
@@ -65,7 +73,7 @@
 <body>
 <div class="sahne">
   <header>
-    <a class="logo" href="/" aria-label="kktcemlakilan.com"><img src="/img/logo.png" alt="kktcemlakilan.com" width="93" height="44"></a>
+    <div class="kimlik"><a class="logo" href="/" aria-label="KKTC Emlak İlan"><img src="/img/logo.png" alt="KKTC Emlak İlan" width="93" height="44"></a><span class="marka" lang="tr">KKTC Emlak İlan</span></div>
     <nav class="diller" aria-label="Dil">
       <button type="button" data-dil="tr" lang="tr">Türkçe</button>
       <button type="button" data-dil="en" lang="en">English</button>
@@ -84,44 +92,45 @@
       <li><strong data-m="n3b">Doğrudan iletişim</strong><span data-m="n3">İlan sahibine ya da emlak ofisine telefonla, WhatsApp'tan ulaşın.</span></li>
     </ul>
     <p class="ofis"><span data-m="ofis">Emlak ofisi misiniz? Açılıştan önce tanışalım:</span> <a href="mailto:info@kktcemlakilan.com">info@kktcemlakilan.com</a></p>
+    <p class="iletisim"><span data-m="wa">WhatsApp hattımız:</span> <a href="https://wa.me/905391189500"><bdi dir="ltr">+90 539 118 95 00</bdi></a></p>
   </main>
 </div>
 <footer>
-  <span>© 2026 Poyraz Özer Trading Ltd. · kktcemlakilan.com</span>
+  <span>© 2026 <span data-m="marka">KKTC Emlak İlan, Poyraz Özer Trading Ltd. markasıdır.</span> kktcemlakilan.com</span>
   <span data-m="foto">Fotoğraf: Girne limanı, A.Savin, Wikimedia Commons (Free Art License 1.3)</span>
 </footer>
 <script>
 (function () {
   var M = {
-    tr: { title: "kktcemlakilan.com — Çok yakında", rozet: "Çok yakında", baslik: "Kuzey Kıbrıs'ın emlak ilanları, tek yerde.",
+    tr: { title: "KKTC Emlak İlan · kktcemlakilan.com — Çok yakında", wa: "WhatsApp hattımız:", marka: "KKTC Emlak İlan, Poyraz Özer Trading Ltd. markasıdır.", rozet: "Çok yakında", baslik: "Kuzey Kıbrıs'ın emlak ilanları, tek yerde.",
           alt: "Satılık, kiralık ve günlük kiralık evler, arsalar ve yeni projeler. Her ilan yayından önce kontrol ediliyor. Açılışa az kaldı.",
           n1b: "Kontrol edilmiş ilanlar", n1: "Her ilan yayına çıkmadan önce ekibimizce incelenir.",
           n2b: "Beş dilde", n2: "Türkçe, English, Русский, Deutsch ve فارسی.",
           n3b: "Doğrudan iletişim", n3: "İlan sahibine ya da emlak ofisine telefonla, WhatsApp'tan ulaşın.",
           ofis: "Emlak ofisi misiniz? Açılıştan önce tanışalım:", nav: "Dil",
           foto: "Fotoğraf: Girne limanı, A.Savin, Wikimedia Commons (Free Art License 1.3)" },
-    en: { title: "kktcemlakilan.com — Coming soon", rozet: "Coming soon", baslik: "North Cyprus property listings, in one place.",
+    en: { title: "KKTC Emlak İlan · kktcemlakilan.com — Coming soon", wa: "Our WhatsApp line:", marka: "KKTC Emlak İlan is a brand of Poyraz Özer Trading Ltd.", rozet: "Coming soon", baslik: "North Cyprus property listings, in one place.",
           alt: "Homes for sale, long-term and holiday rentals, land and new developments. Every listing is checked before it goes live. We open soon.",
           n1b: "Checked listings", n1: "Our team reviews every listing before it is published.",
           n2b: "In five languages", n2: "Türkçe, English, Русский, Deutsch and فارسی.",
           n3b: "Direct contact", n3: "Call or WhatsApp the owner or the agency directly.",
           ofis: "Are you an estate agency? Let's talk before we launch:", nav: "Language",
           foto: "Photo: Kyrenia harbour, A.Savin, Wikimedia Commons (Free Art License 1.3)" },
-    ru: { title: "kktcemlakilan.com — Скоро открытие", rozet: "Скоро открытие", baslik: "Недвижимость Северного Кипра в одном месте.",
+    ru: { title: "KKTC Emlak İlan · kktcemlakilan.com — Скоро открытие", wa: "Наш WhatsApp:", marka: "KKTC Emlak İlan — бренд компании Poyraz Özer Trading Ltd.", rozet: "Скоро открытие", baslik: "Недвижимость Северного Кипра в одном месте.",
           alt: "Продажа, долгосрочная и посуточная аренда, земля и новостройки. Каждое объявление проверяется перед публикацией. Открываемся совсем скоро.",
           n1b: "Проверенные объявления", n1: "Наша команда проверяет каждое объявление до публикации.",
           n2b: "На пяти языках", n2: "Türkçe, English, Русский, Deutsch и فارسی.",
           n3b: "Прямой контакт", n3: "Звоните или пишите в WhatsApp владельцу или агентству напрямую.",
           ofis: "Вы агентство недвижимости? Давайте познакомимся до открытия:", nav: "Язык",
           foto: "Фото: гавань Кирении, A.Savin, Wikimedia Commons (Free Art License 1.3)" },
-    de: { title: "kktcemlakilan.com — Bald verfügbar", rozet: "Bald verfügbar", baslik: "Immobilien in Nordzypern, an einem Ort.",
+    de: { title: "KKTC Emlak İlan · kktcemlakilan.com — Bald verfügbar", wa: "Unsere WhatsApp-Nummer:", marka: "KKTC Emlak İlan ist eine Marke der Poyraz Özer Trading Ltd.", rozet: "Bald verfügbar", baslik: "Immobilien in Nordzypern, an einem Ort.",
           alt: "Kaufen, Mieten und Ferienmiete, Grundstücke und Neubauprojekte. Jede Anzeige wird vor der Veröffentlichung geprüft. Wir starten in Kürze.",
           n1b: "Geprüfte Anzeigen", n1: "Unser Team prüft jede Anzeige, bevor sie online geht.",
           n2b: "In fünf Sprachen", n2: "Türkçe, English, Русский, Deutsch und فارسی.",
           n3b: "Direkter Kontakt", n3: "Rufen Sie den Eigentümer oder das Maklerbüro direkt an oder schreiben Sie per WhatsApp.",
           ofis: "Sie sind ein Immobilienbüro? Lernen wir uns vor dem Start kennen:", nav: "Sprache",
           foto: "Foto: Hafen von Kyrenia, A.Savin, Wikimedia Commons (Free Art License 1.3)" },
-    fa: { title: "kktcemlakilan.com — به‌زودی", rozet: "به‌زودی", baslik: "آگهی‌های املاک قبرس شمالی، در یک جا.",
+    fa: { title: "KKTC Emlak İlan · kktcemlakilan.com — به‌زودی", wa: "شماره واتس‌اپ ما:", marka: "KKTC Emlak İlan برندی از Poyraz Özer Trading Ltd. است.", rozet: "به‌زودی", baslik: "آگهی‌های املاک قبرس شمالی، در یک جا.",
           alt: "خرید، اجاره بلندمدت و روزانه، زمین و پروژه‌های جدید. هر آگهی پیش از انتشار بررسی می‌شود. به‌زودی افتتاح می‌کنیم.",
           n1b: "آگهی‌های بررسی‌شده", n1: "تیم ما هر آگهی را پیش از انتشار بررسی می‌کند.",
           n2b: "به پنج زبان", n2: "Türkçe، English، Русский، Deutsch و فارسی.",
